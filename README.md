@@ -14,7 +14,7 @@
 |---|---|
 | About | 분야·경험 키워드 |
 | Commit Log | GitHub 커밋 기록 (실시간 연동) |
-| Projects | 개발 프로젝트 6개 — 디지털트윈·머신비전 / AI 서비스 / 인터랙션·도구. 카드를 누르면 영상·소개·화면·문제 해결을 열람 |
+| Projects | 개발 프로젝트 10개 — 디지털트윈·머신비전(검사 카메라, 디지털트윈, SO-101 로봇팔, Look Preset Tool, Product Render Studio) / AI 서비스(Dopamine, Memorium) / 인터랙션·도구(Hand Block, Sensor Drone, Sticky Note). 카드를 누르면 영상·소개·화면·문제 해결을 열람 |
 | 3D Works | Character / Vehicle / Unreal Engine / Objects. 렌더 ↔ 와이어프레임 비교 슬라이더, 영상, 갤러리 |
 | Contact | 메일, GitHub |
 
@@ -52,6 +52,7 @@ subinlu22.github.io/
 └── assets/
     ├── 3d/         # 3D 작업 이미지 (렌더 · 와이어프레임)
     ├── projects/   # 프로젝트 화면 · PDF
+    ├── videos/     # 직접 올린 데모 영상(mp4) · 포스터 이미지
     └── hero/       # 히어로 와이어프레임 이미지 · 직선 데이터
 ```
 
@@ -64,7 +65,9 @@ subinlu22.github.io/
 | `data-render` | 대표 이미지 |
 | `data-wire` | 와이어프레임 이미지 (있으면 비교 슬라이더) |
 | `data-extra` | 추가 이미지 목록 (쉼표로 구분). `파일::설명`, `렌더\|와이어` (비교), `#제목` (묶음 제목), `=` (줄 바꿈) |
-| `data-video` | 유튜브 주소 (쉼표로 여러 개) |
+| `data-video` | 유튜브 주소 또는 mp4 경로 (쉼표로 여러 개) |
+| `data-video-poster` | mp4 영상의 포스터 이미지 (영상 순서대로) |
+| `data-video-captions` | 영상 설명 (영상 순서대로) |
 | `data-pdf` | PDF 경로 |
 
 ## 로컬에서 보기
